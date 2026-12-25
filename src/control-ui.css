@@ -1,0 +1,4 @@
+.experiment-rooms-panel { display: grid; gap: .65rem; padding: 1rem; align-content: start; }
+.experiment-rooms-panel textarea { min-height: 8rem; resize: vertical; }
+.experiment-rooms-panel :is(input, textarea, button) { font: inherit; padding: .5rem; max-width: 100%; }
+.experiment-rooms-panel button { text-align: start; overflow-wrap: anywhere; }

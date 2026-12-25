@@ -1,0 +1,23 @@
+{
+  "id": "experiment-rooms",
+  "name": "Experiment Rooms",
+  "description": "Linked forks, checkpoints, and reviewed promotion for Control UI.",
+  "version": "0.1.0",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  },
+  "activation": {
+    "onStartup": true
+  },
+  "contracts": {
+    "tools": []
+  },
+  "controlUi": {
+    "entry": "dist/control-ui/ab7048f721ef2f970eeb1d89f9dae0d2bd7c333a29323d141ffc5ba06ebbaef6/index.js",
+    "styles": [
+      "dist/control-ui/ab7048f721ef2f970eeb1d89f9dae0d2bd7c333a29323d141ffc5ba06ebbaef6/index.css"
+    ]
+  }
+}
